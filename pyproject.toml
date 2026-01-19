@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recon"
+version = "0.1.0"
+description = "Request Confirmation Networks - Distributed Coherence Maximization for Machine Consciousness"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "CIMC-inspired implementation"}
+]
+keywords = [
+    "consciousness",
+    "machine consciousness",
+    "coherence maximization",
+    "cognitive architecture",
+    "artificial intelligence",
+    "neural networks",
+    "attention schema"
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.21.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "black>=23.0.0",
+    "mypy>=1.0.0",
+]
+viz = [
+    "matplotlib>=3.5.0",
+    "networkx>=2.8.0",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/cimc/recon"
+"Documentation" = "https://recon.readthedocs.io"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["recon*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.black]
+line-length = 100
+target-version = ["py39", "py310", "py311"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
